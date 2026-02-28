@@ -1,4 +1,7 @@
-# MQTT-PyClient <img src="https://img.shields.io/badge/Version-0.8b-yellow" alt="Version">
+> [!Warning]
+> This project is **deprecated**. My apologies :(
+# MQTT-PyClient 
+<img src="https://img.shields.io/badge/Version-0.8b-yellow?style=for-the-badge" alt="Version"> <img src="https://img.shields.io/badge/Deprecated-red?style=for-the-badge" alt="Deprecated">
 
 ![MQTT-PyClient Banner](images/logo.png)
 
